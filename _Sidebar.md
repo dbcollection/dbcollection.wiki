@@ -9,6 +9,7 @@
 #### Project
 
 - [Roadmap]()
+- [Release Checklist](Release-Checklist)
 
 #### Contributing
 
