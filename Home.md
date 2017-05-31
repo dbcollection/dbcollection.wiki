@@ -2,7 +2,7 @@ Welcome to the dbcollection wiki!
 
 These pages are primarily intended to help new users in using this package and contributing to the project. 
 
-# Getting Started
+## Getting Started
 
 - [What is dbcollection]()
 - [Install Guide]()
@@ -10,11 +10,11 @@ These pages are primarily intended to help new users in using this package and c
 - [Documentation]()
 - [Available Datasets]()
 
-# Project
+## Project
 
 - [Roadmap]()
 
-# Contributing
+## Contributing
 
 - [How to contribute]()
 - [Coding Guidelines]()
