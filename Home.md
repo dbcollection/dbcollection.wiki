@@ -2,8 +2,21 @@ Welcome to the dbcollection wiki!
 
 These pages are primarily intended to help new users in using this package and contributing to the project. 
 
-## Getting started
+# Getting Started
 
-- How to Contribute - TODO
-- Documentation - TODO
-- Support - TODO
+- [What is dbcollection]()
+- [Install Guide]()
+- [How to use it]()
+- [Documentation]()
+- [Available Datasets]()
+
+# Project
+
+- [Roadmap]()
+
+# Contributing
+
+- [How to contribute]()
+- [Coding Guidelines]()
+- [Submitting Bugs and Suggestions]()
+- [Code Organization]()
