@@ -13,6 +13,7 @@ These pages are primarily intended to help new users in using this package and c
 ## Project
 
 - [Roadmap]()
+- [Release Checklist](Release-Checklist)
 
 ## Contributing
 
