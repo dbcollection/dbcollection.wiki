@@ -17,6 +17,7 @@ These pages are primarily intended to help new users in using this package and c
 ## Contributing
 
 - [How to contribute]()
-- [Coding Guidelines]()
 - [Submitting Bugs and Suggestions]()
 - [Code Organization]()
+- [Coding Guidelines]()
+- [Testing Guidelines]()
