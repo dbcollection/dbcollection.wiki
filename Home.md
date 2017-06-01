@@ -19,6 +19,7 @@ These pages are primarily intended to help new users in using this package and c
 
 - [How to contribute]()
 - [Submitting Bugs and Suggestions]()
+- [Feedback Channels]()
 - [Code Organization]()
 - [Coding Guidelines]()
 - [Testing Guidelines]()
