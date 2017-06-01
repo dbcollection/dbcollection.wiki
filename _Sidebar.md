@@ -15,6 +15,7 @@
 
 - [How to contribute]()
 - [Submitting Bugs and Suggestions]()
+- [Feedback Channels]()
 - [Code Organization]()
 - [Coding Guidelines]()
 - [Testing Guidelines]()
