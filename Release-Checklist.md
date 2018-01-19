@@ -1,6 +1,6 @@
 This documents the recommended procedure for creating a new release of dbcollection. Each of the following steps should be executed in order:
 
-1. Create branch for release, and check out this branch.
+1. Create branch for release, and check out to this branch.
 2. Increment the version number. This is currently located in three places:
     - `setup.py`
     - `dbcollection/__init__.py`
