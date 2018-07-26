@@ -24,12 +24,6 @@ This documents the recommended procedure for creating a new release of dbcollect
     python setup.py sdist upload
     python setup.py bdist_wheel upload
     ```
-10. Release on Anaconda for all platforms:
 
-    ```
-    conda build --python=<2.7, 3.4, 3.5, 3.6> conda-recipe/
-    conda convert -p all <*.tar.bz2> -o outputdir/
-    anaconda upload outputdir/<linux-32, osx-64,win-32,win-64/*>
-    ```
 
 
