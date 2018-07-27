@@ -24,6 +24,6 @@ This documents the recommended procedure for creating a new release of dbcollect
     python setup.py sdist upload
     python setup.py bdist_wheel upload
     ```
-
+10. Update package version number on the website
 
 
